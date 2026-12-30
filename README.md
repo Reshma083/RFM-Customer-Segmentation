@@ -1,5 +1,4 @@
 Customer Segmentation – RFM Analysis Dashboard
-
 1. Project Overview
    
 It is developed using Microsoft Power BI to analyze customer purchasing behaviour and identify valuable customer segments.
