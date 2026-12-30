@@ -22,7 +22,7 @@ This analysis helps businesses understand how recently customers made purchases,
 
 3. Dashboard
 
-Link: 
+Link: <a href="https://github.com/Reshma083/RFM-Customer-Segmentation/blob/main/RFM%20SAVE.pbix.">
 
 4. Key Insights
 
