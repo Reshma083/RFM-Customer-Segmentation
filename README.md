@@ -5,7 +5,7 @@ It is developed using Microsoft Power BI to analyze customer purchasing behaviou
 This analysis helps businesses understand how recently customers made purchases, how frequently they purchase, and how much money they spend. It provides interactive visualizations of customer segmentation, monthly sales trends, product category distribution and monitor sales performance and identify opportunities to improve customer retention.
 
 
-2. Project Process
+2. Process
 
 •	Collect customer transaction data.
 
@@ -22,7 +22,7 @@ This analysis helps businesses understand how recently customers made purchases,
 
 3. Dashboard
 
-Link: <a href="https://github.com/Reshma083/RFM-Customer-Segmentation/blob/main/RFM%20SAVE.pbix.">
+Link: <a href="https://github.com/Reshma083/RFM-Customer-Segmentation/blob/main/RFM%20SAVE.pbix.">Dashboard</a>
 
 4. Key Insights
 
@@ -38,7 +38,10 @@ Link: <a href="https://github.com/Reshma083/RFM-Customer-Segmentation/blob/main/
 
 •	Sales decreased by 6% compared to the previous year.
 
-Screenshot :<img width="615" height="350" alt="Screenshot 2026-12-30 215842" src="https://github.com/user-attachments/assets/24926a3f-1fe9-40bf-a542-16f54825e0cc" />
+Screenshot :
+
+<img width="615" height="350" alt="Screenshot 2026-12-30 215842" src="https://github.com/user-attachments/assets/24926a3f-1fe9-40bf-a542-16f54825e0cc" />
+
 
 5. Reporting
 
